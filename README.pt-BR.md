@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # internal-link-audit
 
@@ -22,6 +22,8 @@ rastreio em link interno.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -202,6 +204,24 @@ As checagens vêm de regras editoriais internas de
 texto; `nofollow` interno é proibido; link quebrado entra no lote de
 conformidade. Foram generalizadas aqui para uso público, sem nenhuma regra
 específica de site ou CMS.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é link interno?](https://lucasferrazseo.com/glossario/link-interno/) (verbete do glossário da Lucas Ferraz SEO): para que serve o link interno, os 4 tipos, como montar pilar e cluster e achar página órfã.
+- [Profundidade de clique em SEO e como medir no crawler](https://lucasferraz.com/blog/profundidade-de-clique/) (artigo no lucasferraz.com): o que o Google disse sobre cliques a partir da home e um script que mede a distância de cada URL.
+- [O que é topic cluster?](https://lucasferrazseo.com/glossario/topic-cluster/) (verbete do glossário da Lucas Ferraz SEO): como se organiza o grupo de páginas ligadas em torno de um assunto, com um exemplo real.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [sitemap-lastmod-audit](https://github.com/LucasFerrazSEO/sitemap-lastmod-audit): Auditoria da precisão do lastmod do sitemap: datas de build, valores inválidos ou futuros, divergência com a página.
+- [sitemap-similarity-check](https://github.com/LucasFerrazSEO/sitemap-similarity-check): Encontra páginas quase duplicadas e títulos parecidos em um sitemap.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI que confere a hierarquia de headings: H1 único, sem nível pulado, sem heading vazio.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Encontra consultas do Google Search Console divididas entre duas ou mais URLs do site.
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Lista conferida de ferramentas de SEO gratuitas e de código aberto por tarefa, com licença e limites.
 
 ## Como contribuir
 

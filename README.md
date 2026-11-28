@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # internal-link-audit
 
@@ -23,6 +23,8 @@ The tool prints its report in Brazilian Portuguese.
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -203,6 +205,24 @@ The checks come from internal editorial rules of
 text; internal `nofollow` is not allowed; a broken link goes into the
 compliance batch. They are generalized here for public use, with no
 site-specific or CMS-specific rules.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é link interno?](https://lucasferrazseo.com/glossario/link-interno/) (glossary entry, Lucas Ferraz SEO): what internal links are for, the four types, how to build pillar and cluster and how to find orphan pages.
+- [Profundidade de clique em SEO e como medir no crawler](https://lucasferraz.com/blog/profundidade-de-clique/) (article on lucasferraz.com): what Google has said about clicks from the home page and a script that measures the distance of each URL.
+- [O que é topic cluster?](https://lucasferrazseo.com/glossario/topic-cluster/) (glossary entry, Lucas Ferraz SEO): how a group of pages linked around one subject is organized, with a real example.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [sitemap-lastmod-audit](https://github.com/LucasFerrazSEO/sitemap-lastmod-audit): Audit of sitemap lastmod accuracy: build-time dates, invalid or future values, live date mismatches.
+- [sitemap-similarity-check](https://github.com/LucasFerrazSEO/sitemap-similarity-check): Finds near-duplicate pages and similar titles across a sitemap.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI that checks heading hierarchy: single H1, no skipped levels, empty headings.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Finds Google Search Console queries split across two or more URLs of a site.
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Verified list of free and open source SEO tools by task, with license and limits.
 
 ## Contributing
 
