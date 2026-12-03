@@ -14,8 +14,27 @@ rastreio em link interno.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Ferramenta de linha de comando que rastreia o site e audita os links internos |
+| Para quem é | Profissionais de SEO e editores que auditam os links internos de um site |
+| Problema que resolve | Crawlers que param no código de status deixam passar problemas editoriais como link repetido no mesmo texto, âncora genérica e página que só o sitemap conhece |
+| O que verifica | Páginas órfãs, links de entrada e profundidade de clique, mesma URL linkada duas vezes no mesmo corpo, âncoras genéricas e conflito de âncora, nofollow interno, links com redirecionamento e quebrados, parâmetros de rastreamento |
+| Entrada | URL inicial e, se quiser, a URL do sitemap |
+| Saída | Relatório no terminal, CSV com uma linha por link interno, JSON, código de saída 1 com --strict |
+| Requisitos | Python 3.9+, requests, beautifulsoup4 e lxml |
+| Onde roda | Rastreia um host pela rede, lê o robots.txt e espera 1 segundo entre requisições por padrão |
+| Idioma do relatório | Português do Brasil |
+| Limitações | Não executa JavaScript, e com --max-urls baixo os links de entrada ficam subestimados e as órfãs superestimadas |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)

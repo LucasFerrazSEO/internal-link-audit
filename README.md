@@ -15,8 +15,27 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 
 The tool prints its report in Brazilian Portuguese.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line internal link audit crawler |
+| Who it is for | SEO professionals and editors who audit the internal linking of a site |
+| Problem it solves | Crawlers that stop at status codes miss editorial problems such as repeated links in one text, generic anchors and pages only the sitemap knows |
+| What it checks | Orphan pages, inbound links and click depth, same URL linked twice in one body, generic anchors and anchor conflicts, internal nofollow, redirecting and broken links, tracking parameters |
+| Input | Start URL, optionally the sitemap URL |
+| Output | Terminal report, CSV with one row per internal link, JSON, exit code 1 with --strict |
+| Requirements | Python 3.9+, requests, beautifulsoup4 and lxml |
+| Runs on | Crawls one host over the network, reads robots.txt, waits 1 second between requests by default |
+| Report language | Brazilian Portuguese |
+| Limitations | It does not execute JavaScript, and a low --max-urls underestimates inbound links and overestimates orphans |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)

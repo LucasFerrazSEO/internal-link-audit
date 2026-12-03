@@ -16,8 +16,27 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 
 La herramienta imprime el informe en portugués de Brasil.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Herramienta de línea de comandos que rastrea el sitio y audita los enlaces internos |
+| Para quién es | Profesionales de SEO y editores que auditan los enlaces internos de un sitio |
+| Problema que resuelve | Los rastreadores que se quedan en el código de estado no ven problemas editoriales como enlaces repetidos en un texto, anclas genéricas y páginas que solo conoce el sitemap |
+| Qué verifica | Páginas huérfanas, enlaces de entrada y profundidad de clic, misma URL enlazada dos veces en un cuerpo, anclas genéricas y conflictos de ancla, nofollow interno, enlaces con redirección y rotos, parámetros de seguimiento |
+| Entrada | URL inicial y, de forma opcional, la URL del sitemap |
+| Salida | Informe en la terminal, CSV con una fila por enlace interno, JSON, código de salida 1 con --strict |
+| Requisitos | Python 3.9+, requests, beautifulsoup4 y lxml |
+| Dónde se ejecuta | Rastrea un host por la red, lee el robots.txt y espera 1 segundo entre solicitudes por defecto |
+| Idioma del informe | Portugués de Brasil |
+| Limitaciones | No ejecuta JavaScript, y con un --max-urls bajo los enlaces de entrada quedan subestimados y las huérfanas sobrestimadas |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)
