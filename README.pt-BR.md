@@ -12,6 +12,8 @@ linkada duas vezes no mesmo texto, âncora genérica, conflito de âncora,
 `nofollow` interno, link interno que redireciona ou quebra e parâmetro de
 rastreio em link interno.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)
