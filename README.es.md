@@ -12,6 +12,8 @@ la misma URL enlazada dos veces en un texto, anclas genéricas, conflictos de
 anclas, `nofollow` interno, enlaces internos que redirigen o están rotos y
 parámetros de seguimiento en enlaces internos.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 La herramienta imprime el informe en portugués de Brasil.
 
 ## Contenido

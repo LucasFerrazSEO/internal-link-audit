@@ -11,6 +11,8 @@ links, deep pages, the same URL linked twice in one text, generic anchors,
 anchor conflicts, internal `nofollow`, redirecting and broken internal
 links, and tracking parameters on internal links.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The tool prints its report in Brazilian Portuguese.
 
 ## Contents
