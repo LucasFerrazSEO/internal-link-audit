@@ -12,7 +12,7 @@ la misma URL enlazada dos veces en un texto, anclas genéricas, conflictos de
 anclas, `nofollow` interno, enlaces internos que redirigen o están rotos y
 parámetros de seguimiento en enlaces internos.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 La herramienta imprime el informe en portugués de Brasil.
 
@@ -31,7 +31,7 @@ La herramienta imprime el informe en portugués de Brasil.
 | Idioma del informe | Portugués de Brasil |
 | Limitaciones | No ejecuta JavaScript, y con un --max-urls bajo los enlaces de entrada quedan subestimados y las huérfanas sobrestimadas |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -234,11 +234,9 @@ específicas del sitio ni de ningún CMS.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [O que é link interno?](https://lucasferrazseo.com/glossario/link-interno/) (entrada del glosario de Lucas Ferraz SEO): para qué sirve el enlace interno, los 4 tipos, cómo armar pilar y clúster y encontrar páginas huérfanas.
 - [Profundidade de clique em SEO e como medir no crawler](https://lucasferraz.com/blog/profundidade-de-clique/) (artículo en lucasferraz.com): lo que Google ha dicho sobre los clics desde la página de inicio y un script que mide la distancia de cada URL.
-- [O que é topic cluster?](https://lucasferrazseo.com/glossario/topic-cluster/) (entrada del glosario de Lucas Ferraz SEO): cómo se organiza el grupo de páginas enlazadas en torno a un tema, con un ejemplo real.
 
 ## Repositorios relacionados
 

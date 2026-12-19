@@ -11,7 +11,7 @@ links, deep pages, the same URL linked twice in one text, generic anchors,
 anchor conflicts, internal `nofollow`, redirecting and broken internal
 links, and tracking parameters on internal links.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 The tool prints its report in Brazilian Portuguese.
 
@@ -30,7 +30,7 @@ The tool prints its report in Brazilian Portuguese.
 | Report language | Brazilian Portuguese |
 | Limitations | It does not execute JavaScript, and a low --max-urls underestimates inbound links and overestimates orphans |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
@@ -229,11 +229,9 @@ site-specific or CMS-specific rules.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
-- [O que é link interno?](https://lucasferrazseo.com/glossario/link-interno/) (glossary entry, Lucas Ferraz SEO): what internal links are for, the four types, how to build pillar and cluster and how to find orphan pages.
 - [Profundidade de clique em SEO e como medir no crawler](https://lucasferraz.com/blog/profundidade-de-clique/) (article on lucasferraz.com): what Google has said about clicks from the home page and a script that measures the distance of each URL.
-- [O que é topic cluster?](https://lucasferrazseo.com/glossario/topic-cluster/) (glossary entry, Lucas Ferraz SEO): how a group of pages linked around one subject is organized, with a real example.
 
 ## Related repositories
 

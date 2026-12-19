@@ -12,7 +12,7 @@ linkada duas vezes no mesmo texto, âncora genérica, conflito de âncora,
 `nofollow` interno, link interno que redireciona ou quebra e parâmetro de
 rastreio em link interno.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -29,7 +29,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Idioma do relatório | Português do Brasil |
 | Limitações | Não executa JavaScript, e com --max-urls baixo os links de entrada ficam subestimados e as órfãs superestimadas |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -228,11 +228,9 @@ específica de site ou CMS.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [O que é link interno?](https://lucasferrazseo.com/glossario/link-interno/) (verbete do glossário da Lucas Ferraz SEO): para que serve o link interno, os 4 tipos, como montar pilar e cluster e achar página órfã.
 - [Profundidade de clique em SEO e como medir no crawler](https://lucasferraz.com/blog/profundidade-de-clique/) (artigo no lucasferraz.com): o que o Google disse sobre cliques a partir da home e um script que mede a distância de cada URL.
-- [O que é topic cluster?](https://lucasferrazseo.com/glossario/topic-cluster/) (verbete do glossário da Lucas Ferraz SEO): como se organiza o grupo de páginas ligadas em torno de um assunto, com um exemplo real.
 
 ## Repositórios relacionados
 
