@@ -237,6 +237,7 @@ This page explains the subject in more depth. It is written in Brazilian Portugu
 
 Other open source repositories by the same author:
 
+- [topical-map-seo-geo](https://github.com/LucasFerrazSEO/topical-map-seo-geo): Open method, file format, validator and examples to plan which pages a site needs.
 - [sitemap-lastmod-audit](https://github.com/LucasFerrazSEO/sitemap-lastmod-audit): Audit of sitemap lastmod accuracy: build-time dates, invalid or future values, live date mismatches.
 - [sitemap-similarity-check](https://github.com/LucasFerrazSEO/sitemap-similarity-check): Finds near-duplicate pages and similar titles across a sitemap.
 - [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI that checks heading hierarchy: single H1, no skipped levels, empty headings.
